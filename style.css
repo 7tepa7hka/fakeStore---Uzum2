@@ -1,0 +1,221 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(135deg);
+  font-family: system-ui, sans-serif;
+  padding: 40px;
+  background-color: black;
+}
+
+.meny {
+  background-color: black;
+  width: 90%;
+  height: 200px;
+  margin: auto;
+  border: 1px solid white;
+  border-radius: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 30px;
+  align-items: start;
+  width: 80%;
+  margin: auto;
+  margin-top: 200px;
+}
+
+.conr1 {
+  background: white;
+  border-radius: 24px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  height: 400px;
+
+  animation: cardIn 0.6s ease forwards;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.conr1:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+}
+
+.conr1__img1 {
+  width: 100%;
+  height: 240px;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.conr1:hover .conr1__img1 {
+  transform: scale(1.08);
+}
+
+.conr1__price1 {
+  color: #6a00ff;
+  font-size: 22px;
+}
+
+.conr1__description {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.conr1__rating {
+  font-size: 13px;
+  color: #888;
+}
+
+@keyframes cardIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* */
+
+.lol1 {
+  width: 100%;
+  background: #1a1a1a;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+  padding: 0 25px;
+  border: 1px solid #333;
+}
+
+.metka {
+  font-size: 24px;
+  color: #bbb;
+  transition: 0.2s;
+}
+
+.metka:hover {
+  color: #7c3aed;
+}
+
+.kol1,
+.mlol2 select {
+  width: 130px;
+  height: 32px;
+  margin-left: 15px;
+  border-radius: 5px;
+  background: #222;
+  color: #eee;
+  border: 1px solid #444;
+  padding: 0 8px;
+  transition: 0.2s;
+}
+
+.kol1:hover,
+.mlol2 select:hover {
+  border-color: #7c3aed;
+}
+
+.kol3,
+.kol4 {
+  color: #ddd;
+  margin-left: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.kol3:hover,
+.kol4:hover {
+  color: #7c3aed;
+}
+
+.mlol2 {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.poloska {
+  width: 1px;
+  height: 30px;
+  background: #444;
+  border: none;
+}
+
+/* */
+
+/* SEARCH BAR */
+
+.lol2 {
+  width: 900px;
+  height: 80px;
+  background-color: #1a1a1a;
+  margin: auto;
+  margin-top: 40px;
+  border: 1px solid #333;
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* Input */
+
+.kol5 {
+  width: 60%;
+  height: 40px;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background: #222;
+  color: white;
+  padding-left: 12px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.kol5::placeholder {
+  color: #aaa;
+}
+
+.kol5:focus {
+  border-color: #7c3aed;
+}
+
+/* Button */
+
+.kol6 {
+  height: 40px;
+  padding: 0 25px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.kol6:hover {
+  background: #7c3aed;
+}
